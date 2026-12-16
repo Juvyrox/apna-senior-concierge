@@ -42,9 +42,9 @@ export const site = {
   rateHourly: '$60 an hour',
   // Estate Transition Concierge: public starting rate; total depends on project size.
   estateRate: 'From $100 an hour',
-  foundingNote: 'Families who start early pay $50 an hour for their first year.',
+  foundingNote: 'The first families to sign up pay $50 an hour for their first 12 months.',
   // Shown above the headline while Apna is not yet open. Set to '' once visits begin.
-  launchNote: '',
+  launchNote: 'Weekend visits begin July 2027. Families can reserve a place now.',
   plans: {
     chai: { hours: '2 hours a week' },
     dawat: { hours: '4 hours a week' },

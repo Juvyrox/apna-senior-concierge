@@ -12,7 +12,7 @@ export const faq: FaqItem[] = [
   {
     question: 'Are you taking families now?',
     answer:
-      'Yes. Send the form and I will call you to talk it through, and I will give you a start date as soon as I have one.',
+      'Weekend visits begin in July 2027, and I am taking families now. Send the form and I will call you to talk it through and hold a place for your family.',
   },
   {
     question: "My parent says they don't need help.",
@@ -65,6 +65,16 @@ export const faq: FaqItem[] = [
       'An agency sends whoever is free that day, usually for three or four hours at a time. With Apna the same person visits every week, in your parent’s language, and a visit can be as short as two hours.',
   },
   {
+    question: 'How do I pay?',
+    answer:
+      'I send one invoice a month, and you pay by card within 3 days. Visits can be moved or cancelled with 24 hours\' notice. A visit cancelled with less notice is charged at the two-hour minimum.',
+  },
+  {
+    question: 'Can you help my parent with wudu?',
+    answer:
+      'Yes. If your parent asks, I can bring water, steady them and help them wash for prayer. I plan visits around prayer times.',
+  },
+  {
     question: 'What does Apna not do?',
     answer:
       'No medical or nursing care, no giving of medication (reminders only), no lifting, bathing or dressing, and no legal, tax or money advice. If your parent needs those, I will say so on the first call.',
@@ -72,6 +82,6 @@ export const faq: FaqItem[] = [
   {
     question: 'What if we need to pause or stop?',
     answer:
-      "Tell me, and we will work it out together. The details are in the written agreement.",
+      "Either of us can end visits with 14 days' written notice, and a text or email counts. You only pay for visits that already happened. The details are in the written agreement.",
   },
 ];

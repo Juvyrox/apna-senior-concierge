@@ -14,7 +14,7 @@ export const services: Service[] = [
   },
   {
     title: 'Phones and video calls',
-    body: 'I set up WhatsApp, photos and video calls and practise them with your parent, so family abroad are one tap away.',
+    body: 'I set up WhatsApp, photos and video calls and practice them with your parent, so family abroad are one tap away.',
   },
   {
     title: 'Groceries and errands, brought to the door',
